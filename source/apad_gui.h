@@ -97,7 +97,7 @@ dll_import text_body AllocateTextBody(f32  containerLeft,
 																			f32  textHeight, 
 																			ui16 maxLength, // Set to Null for no limit 
 																			ui8  flags);
-dll_import void 		 ClearText(text_body& tb);
+dll_import void 		 ClearText(text_body& tb); // Can call without checking GetTextLength() first
 dll_import void 		 FreeText(text_body& tb);
 dll_import char* 		 FindChar(char c, ui16 pos, bool scanForward, text_body& tb);
 dll_import char* 		 // Does NOT contains a null char, use GetTextLength(text_body&) for the length
